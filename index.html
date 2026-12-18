@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="1CL Checklist">
+  <title>1CL — Electronic Checklist (iPad mini Portrait)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-night">
+  <div class="app-frame">
+    <header id="toolbar" class="toolbar"></header>
+    <div id="workspace" class="workspace">
+      <main id="mainPanel" class="main-panel"></main>
+      <nav id="fincaturaRail" class="fincatura-rail" aria-label="Fincatura Sezioni"></nav>
+    </div>
+
+    <div id="indexModal" class="overlay-backdrop">
+      <div class="modal-box">
+        <div class="modal-head">
+          <strong>INDICE COMPLETO PUBBLICAZIONE S1000D</strong>
+          <button class="tb-btn" data-action="close-modal" data-target="indexModal">CHIUDI ✕</button>
+        </div>
+        <div id="indexModalBody" class="modal-body"></div>
+      </div>
+    </div>
+
+    <div id="adminModal" class="overlay-backdrop">
+      <div class="modal-box">
+        <div class="modal-head">
+          <strong>CONSOLE ADMIN — IMPORTAZIONE XML S1000D</strong>
+          <button class="tb-btn" data-action="close-modal" data-target="adminModal">CHIUDI ✕</button>
+        </div>
+        <div id="adminModalBody" class="modal-body"></div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
